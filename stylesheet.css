@@ -92,6 +92,7 @@ color-scheme: light;
 --border28: 1px solid #F093A3;
 --border29: 2px solid #EE788E;
 --border30: 1px solid #F7ACB9;
+--border31: 2px solid #98BA23;
 --background1: #FFFDF9;
 --background2: #76CFA7;
 --background3: #EA526C;
@@ -349,6 +350,7 @@ color-scheme: dark;
 --border28: 1px solid #262B35;
 --border29: 2px solid #43485C;
 --border30: 1px solid #43485C;
+--border31: 2px solid #98BA23;
 --background1: #262B35;
 --background2: #2C2F3A;
 --background3: #EA526C;
@@ -390,7 +392,7 @@ color-scheme: dark;
 --background39: #98BA23;
 --background40: #98BA23;
 --quote:#1F232C;
---degrade: linear-gradient(-45deg,#EA526C,#98BA23)!important;
+--degrade: linear-gradient(-45deg,#EA526C,#EA526C)!important;
 --degrade1: linear-gradient(-45deg,#98BA23,#EA526C)!important;
 --degrag: #76CFA7;
 --gr1: #DD463E;
@@ -4685,9 +4687,9 @@ text-align:center; font-size:12px; text-transform:uppercase; line-height:16px;
 .ficheava img {
 margin:5px auto 0; width:200px;
 padding:5px;
-border:var(--border6);
+border:var(--border31);
 border-radius:7px;
-background:var(--background5);
+background:var(--background40);
 }
 
 
@@ -5039,9 +5041,9 @@ text-align:center; font-size:12px; text-transform:uppercase; line-height:16px;
 .liensava img {
 margin:5px auto 0; width:60px;
 padding:5px;
-border:var(--border6);
+border:var(--border31);
 border-radius:7px;
-background:var(--background5);
+background:var(--background40);
 }
 
 
@@ -5236,9 +5238,9 @@ text-align:center; font-size:12px; text-transform:uppercase; line-height:16px;
 .imglog img {
 margin:5px auto 0; width:200px;
 padding:5px;
-border:var(--border6);
+border:var(--border31);
 border-radius:7px;
-background:var(--background5);
+background:var(--background40);
 }
 
 
@@ -5259,9 +5261,9 @@ text-align:center; font-size:12px; text-transform:uppercase; line-height:16px;
 margin:5px auto 0;
 width:200px;
 padding:5px;
-border:var(--border6);
+border:var(--border31);
 border-radius:7px;
-background:var(--background5);
+background:var(--background40);
 }
 
 
